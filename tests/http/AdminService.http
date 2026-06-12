@@ -1,0 +1,205 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Customers
+# @name Customers_GET
+GET {{server}}/odata/v4/admin/Customers
+Authorization: Basic {{username}}:{{password}}
+
+
+### Customers
+# @name Customers_POST
+POST {{server}}/odata/v4/admin/Customers
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "Customers-8259876",
+  "firstName": "firstName-8259876",
+  "lastName": "lastName-8259876",
+  "name": "name-8259876",
+  "email": "email-8259876",
+  "phone": "phone-8259876",
+  
+  "addresses": [
+    {
+      "ID": "28093638-d309-4d4c-8f6c-57a493283fff",
+      "city": "city-28093638",
+      "postCode": "postCode-28093638",
+      "streetAddress": "streetAddress-28093638",
+      "createdAt": "2007-02-13T00:00:00.000Z",
+      "createdBy": "createdBy.gq56u@example.com",
+      "modifiedAt": "2021-12-12T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.gq56u@example.org"
+    },
+    {
+      "ID": "28093639-d3c0-4488-a817-ff7e01a81a21",
+      "city": "city-28093639",
+      "postCode": "postCode-28093639",
+      "streetAddress": "streetAddress-28093639",
+      "createdAt": "2005-12-27T00:00:00.000Z",
+      "createdBy": "createdBy.gq56v@example.org",
+      "modifiedAt": "2011-02-14T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.gq56v@example.net"
+    }
+  ],
+  "createdAt": "2007-06-18T00:00:00.000Z",
+  "createdBy": "createdBy.4x1d0@example.net",
+  "modifiedAt": "2001-10-22T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.4x1d0@example.org"
+}
+
+
+### Customers
+# @name Customers_PATCH
+PATCH {{server}}/odata/v4/admin/Customers/Customers-8259876
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "Customers-8259876",
+  "firstName": "firstName-8259876",
+  "lastName": "lastName-8259876",
+  "name": "name-8259876",
+  "email": "email-8259876",
+  "phone": "phone-8259876",
+  
+  "addresses": [
+    {
+      "ID": "28093638-d309-4d4c-8f6c-57a493283fff",
+      "city": "city-28093638",
+      "postCode": "postCode-28093638",
+      "streetAddress": "streetAddress-28093638",
+      "createdAt": "2007-02-13T00:00:00.000Z",
+      "createdBy": "createdBy.gq56u@example.com",
+      "modifiedAt": "2021-12-12T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.gq56u@example.org"
+    },
+    {
+      "ID": "28093639-d3c0-4488-a817-ff7e01a81a21",
+      "city": "city-28093639",
+      "postCode": "postCode-28093639",
+      "streetAddress": "streetAddress-28093639",
+      "createdAt": "2005-12-27T00:00:00.000Z",
+      "createdBy": "createdBy.gq56v@example.org",
+      "modifiedAt": "2011-02-14T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.gq56v@example.net"
+    }
+  ],
+  "createdAt": "2007-06-18T00:00:00.000Z",
+  "createdBy": "createdBy.4x1d0@example.net",
+  "modifiedAt": "2001-10-22T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.4x1d0@example.org"
+}
+
+
+### Customers
+# @name Customers_DELETE
+DELETE {{server}}/odata/v4/admin/Customers/Customers-8259876
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Incidents
+# @name Incidents_GET
+GET {{server}}/odata/v4/admin/Incidents
+Authorization: Basic {{username}}:{{password}}
+
+
+### Incidents
+# @name Incidents_POST
+POST {{server}}/odata/v4/admin/Incidents
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "17250888-51b9-401d-8664-017ae69cdff2",
+  "customer": {
+    "ID": "Customers-8259876"
+  },
+  "title": "title-17250888",
+  "urgency": {
+    "code": "M"
+  },
+  "status": {
+    "code": "H"
+  },
+  "conversation": [
+    {
+      "ID": "30854978-9f49-4738-9db8-b9473e920bc6",
+      "timestamp": "2004-07-06T00:00:00.000Z",
+      "author": "author.idbuq@example.com",
+      "message": "message-30854978"
+    },
+    {
+      "ID": "30854979-81a4-4e7b-9de1-0b1c933bb729",
+      "timestamp": "2014-07-03T00:00:00.000Z",
+      "author": "author.idbur@example.net",
+      "message": "message-30854979"
+    }
+  ],
+  "createdAt": "2000-03-27T00:00:00.000Z",
+  "createdBy": "createdBy.a9qvc@example.com",
+  "modifiedAt": "2020-05-26T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.a9qvc@example.net"
+}
+
+
+### Incidents
+# @name Incidents_PATCH
+PATCH {{server}}/odata/v4/admin/Incidents/17250888-51b9-401d-8664-017ae69cdff2
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "17250888-51b9-401d-8664-017ae69cdff2",
+  "customer": {
+    "ID": "Customers-8259876"
+  },
+  "title": "title-17250888",
+  "urgency": {
+    "code": "M"
+  },
+  "status": {
+    "code": "H"
+  },
+  "conversation": [
+    {
+      "ID": "30854978-9f49-4738-9db8-b9473e920bc6",
+      "timestamp": "2004-07-06T00:00:00.000Z",
+      "author": "author.idbuq@example.com",
+      "message": "message-30854978"
+    },
+    {
+      "ID": "30854979-81a4-4e7b-9de1-0b1c933bb729",
+      "timestamp": "2014-07-03T00:00:00.000Z",
+      "author": "author.idbur@example.net",
+      "message": "message-30854979"
+    }
+  ],
+  "createdAt": "2000-03-27T00:00:00.000Z",
+  "createdBy": "createdBy.a9qvc@example.com",
+  "modifiedAt": "2020-05-26T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.a9qvc@example.net"
+}
+
+
+### Incidents
+# @name Incidents_DELETE
+DELETE {{server}}/odata/v4/admin/Incidents/17250888-51b9-401d-8664-017ae69cdff2
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Urgency
+# @name Urgency_GET
+GET {{server}}/odata/v4/admin/Urgency
+Authorization: Basic {{username}}:{{password}}
+
+
+### Status
+# @name Status_GET
+GET {{server}}/odata/v4/admin/Status
+Authorization: Basic {{username}}:{{password}}
